@@ -1,8 +1,0 @@
-streamlit
-ollama
-faiss-cpu
-sentence-transformers
-langchain-text-splitters
-pypdf
-python-docx
-numpy
